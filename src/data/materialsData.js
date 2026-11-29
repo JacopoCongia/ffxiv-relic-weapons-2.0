@@ -186,7 +186,164 @@ const materialsData = {
       ],
       zeta: [],
     },
-    heavensward: {},
+    heavensward: {
+      animated: [
+        {
+          id: "luminous_wind_crystal",
+          name: "Luminous Wind Crystal",
+          icon: "/icons/heavensward-icons/materials/luminous_wind_crystal.png",
+          perWeapon: 1,
+          category: "animated",
+        },
+        {
+          id: "luminous_fire_crystal",
+          name: "Luminous Fire Crystal",
+          icon: "/icons/heavensward-icons/materials/luminous_fire_crystal.png",
+          perWeapon: 1,
+          category: "animated",
+        },
+        {
+          id: "luminous_lightning_crystal",
+          name: "Luminous Lightning Crystal",
+          icon: "/icons/heavensward-icons/materials/luminous_lightning_crystal.png",
+          perWeapon: 1,
+          category: "animated",
+        },
+        {
+          id: "luminous_ice_crystal",
+          name: "Luminous Ice Crystal",
+          icon: "/icons/heavensward-icons/materials/luminous_ice_crystal.png",
+          perWeapon: 1,
+          category: "animated",
+        },
+        {
+          id: "luminous_earth_crystal",
+          name: "Luminous Earth Crystal",
+          icon: "/icons/heavensward-icons/materials/luminous_earth_crystal.png",
+          perWeapon: 1,
+          category: "animated",
+        },
+        {
+          id: "luminous_water_crystal",
+          name: "Luminous Water Crystal",
+          icon: "/icons/heavensward-icons/materials/luminous_water_crystal.png",
+          perWeapon: 1,
+          category: "animated",
+        },
+      ],
+      // Awoken needs no materials or tomestones: the step is a list of dungeons.
+      awoken: [],
+      anima: [
+        {
+          id: "unidentifiable_bone",
+          name: "Unidentifiable Bone",
+          icon: "/icons/heavensward-icons/materials/unidentifiable_bone.png",
+          perWeapon: 10,
+          category: "anima",
+        },
+        {
+          id: "unidentifiable_shell",
+          name: "Unidentifiable Shell",
+          icon: "/icons/heavensward-icons/materials/unidentifiable_shell.png",
+          perWeapon: 10,
+          category: "anima",
+        },
+        {
+          id: "unidentifiable_ore",
+          name: "Unidentifiable Ore",
+          icon: "/icons/heavensward-icons/materials/unidentifiable_ore.png",
+          perWeapon: 10,
+          category: "anima",
+        },
+        {
+          id: "unidentifiable_seeds",
+          name: "Unidentifiable Seeds",
+          icon: "/icons/heavensward-icons/materials/unidentifiable_seeds.png",
+          perWeapon: 10,
+          category: "anima",
+        },
+        {
+          id: "adamantite_francesca",
+          name: "Adamantite Francesca",
+          icon: "/icons/heavensward-icons/materials/adamantite_francesca.png",
+          perWeapon: 4,
+          category: "anima",
+        },
+        {
+          id: "titanium_alloy_mirror",
+          name: "Titanium Alloy Mirror",
+          icon: "/icons/heavensward-icons/materials/titanium_alloy_mirror.png",
+          perWeapon: 4,
+          category: "anima",
+        },
+        {
+          id: "dispelling_arrow",
+          name: "Dispelling Arrow",
+          icon: "/icons/heavensward-icons/materials/dispelling_arrow.png",
+          perWeapon: 4,
+          category: "anima",
+        },
+        {
+          id: "kingcake",
+          name: "Kingcake",
+          icon: "/icons/heavensward-icons/materials/kingcake.png",
+          perWeapon: 4,
+          category: "anima",
+        },
+      ],
+      hyperconductive: [
+        {
+          id: "aether_oil",
+          name: "Aether Oil",
+          icon: "/icons/heavensward-icons/materials/aether_oil.png",
+          perWeapon: 5,
+          category: "hyperconductive",
+        },
+      ],
+      reconditioned: [
+        {
+          id: "umbrite",
+          name: "Umbrite",
+          icon: "/icons/heavensward-icons/materials/umbrite.png",
+          perWeapon: 60,
+          category: "reconditioned",
+        },
+        {
+          id: "crystal_sand",
+          name: "Crystal Sand",
+          icon: "/icons/heavensward-icons/materials/crystal_sand.png",
+          perWeapon: 60,
+          category: "reconditioned",
+        },
+      ],
+      sharpened: [
+        {
+          id: "singing_cluster",
+          name: "Singing Cluster",
+          icon: "/icons/heavensward-icons/materials/singing_cluster.png",
+          perWeapon: 50,
+          category: "sharpened",
+        },
+      ],
+      complete: [
+        {
+          id: "pneumite",
+          name: "Pneumite",
+          icon: "/icons/heavensward-icons/materials/pneumite.png",
+          perWeapon: 15,
+          category: "complete",
+        },
+      ],
+      lux: [
+        {
+          id: "archaic_enchanted_ink",
+          name: "Archaic Enchanted Ink",
+          icon: "/icons/heavensward-icons/materials/archaic_enchanted_ink.png",
+          perWeapon: 1,
+          category: "lux",
+        },
+      ],
+    },
     stormblood: {
       antiquated: [
         {

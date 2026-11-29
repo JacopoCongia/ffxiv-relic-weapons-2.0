@@ -203,6 +203,96 @@ const sectionsData = {
       notes: "You can get Eureka Fragments from The Baldesion Arsenal",
     },
   ],
+  heavensward: [
+    {
+      id: "animated",
+      name: "Animated Weapons",
+      category: "animated",
+      patchInfo: "iLvl 170 (Patch 3.15)",
+      materials: materialsData.materials.heavensward.animated,
+      tomestones: null,
+      tomestoneAmount: null,
+      notes:
+        "Each Luminous Crystal drops only from FATEs finished with a Gold rating while the quest Soul without Life is active: Wind in The Sea of Clouds, Fire in Azys Lla, Lightning in The Churning Mists, Ice in Coerthas Western Highlands, Earth in The Dravanian Forelands and Water in The Dravanian Hinterlands. Instead of the six crystals, you can trade in one Zodiac Zeta weapon of any job (for a Paladin, the sword and the shield).",
+    },
+    {
+      id: "awoken",
+      name: "Awoken Weapons",
+      category: "awoken",
+      patchInfo: "iLvl 200 (Patch 3.15)",
+      materials: materialsData.materials.heavensward.awoken,
+      tomestones: null,
+      tomestoneAmount: null,
+      notes:
+        "No materials or tomestones. With the Animated weapon equipped, clear these dungeons in order (unsynced is fine): Snowcloak, Sastasha (Hard), The Sunken Temple of Qarn (Hard), The Keeper of the Lake, The Wanderer's Palace (Hard), Amdapor Keep (Hard), The Dusk Vigil, Sohm Al, The Aery and The Vault.",
+    },
+    {
+      id: "anima",
+      name: "Anima Weapons",
+      category: "anima",
+      patchInfo: "iLvl 210 (Patch 3.15)",
+      materials: materialsData.materials.heavensward.anima,
+      tomestones: materialsData.tomestones.poetics,
+      tomestoneAmount: 6000,
+      notes:
+        "The tomestones buy the 40 Unidentifiable items (150 each from Auriana in Mor Dhona or Hismena in Idyllshire). The four crafted items can also be bought for 5,000 Grand Company seals each. Trade each set of 10 Unidentifiable items and 4 crafted items to Cristiana in Mor Dhona.",
+    },
+    {
+      id: "hyperconductive",
+      name: "Hyperconductive Weapons",
+      category: "hyperconductive",
+      patchInfo: "iLvl 230 (Patch 3.25)",
+      materials: materialsData.materials.heavensward.hyperconductive,
+      tomestones: materialsData.tomestones.poetics,
+      tomestoneAmount: 1750,
+      notes:
+        "The tomestones buy the 5 Aether Oil (350 each from Hismena in Idyllshire).",
+    },
+    {
+      id: "reconditioned",
+      name: "Reconditioned Weapons",
+      category: "reconditioned",
+      patchInfo: "iLvl 240 (Patch 3.3)",
+      materials: materialsData.materials.heavensward.reconditioned,
+      tomestones: materialsData.tomestones.poetics,
+      tomestoneAmount: 4500,
+      notes:
+        "The cards show 60 Umbrite and 60 Crystal Sand, the most a weapon needs: it can take a few less (about 57 to 60 of each). The tomestones buy the Umbrite (75 each from Hismena in Idyllshire). Ulan in Idyllshire gives 2 Crystal Sand for 5 Blue Crafters' Scrip Tokens, 5 Blue Gatherers' Scrip Tokens, or 5 Superior Enchanted Ink and 5 Thavnairian Mist.",
+    },
+    {
+      id: "sharpened",
+      name: "Sharpened Weapons",
+      category: "sharpened",
+      patchInfo: "iLvl 260 (Patch 3.45)",
+      materials: materialsData.materials.heavensward.sharpened,
+      tomestones: materialsData.tomestones.poetics,
+      tomestoneAmount: 2000,
+      notes:
+        "The tomestones buy all 50 Singing Clusters (40 each from Hismena in Idyllshire). The daily quest Cut from a Different Cloth gives 1 and the weekly quest Seeking Inspiration gives 18, so you may need fewer.",
+    },
+    {
+      id: "complete",
+      name: "Complete Weapons",
+      category: "complete",
+      patchInfo: "iLvl 270 (Patch 3.5)",
+      materials: materialsData.materials.heavensward.complete,
+      tomestones: materialsData.tomestones.poetics,
+      tomestoneAmount: 1500,
+      notes:
+        "The tomestones buy the 15 Pneumite (100 each from Hismena or Auriana). As the weapon's job, also clear The Lost City of Amdapor (Hard), The Great Gubal Library (Hard) and Sohm Al (Hard), and fill about 2,000 points of Aetheric Density with Heavensward FATEs and duties, the Sharpened weapon equipped. Alexander - The Eyes of the Creator (Savage), unsynced, is the fastest.",
+    },
+    {
+      id: "lux",
+      name: "Lux Weapons",
+      category: "lux",
+      patchInfo: "iLvl 275 (Patch 3.55a)",
+      materials: materialsData.materials.heavensward.lux,
+      tomestones: materialsData.tomestones.poetics,
+      tomestoneAmount: 500,
+      notes:
+        "The tomestones buy the Archaic Enchanted Ink. With the Complete weapon equipped, clear 12 trials unsynced, in four groups: The Bowl of Embers, The Howling Eye and The Navel (Hard); then Thornmarch, The Whorleater, The Striking Tree and The Akh Afah Amphitheatre (Hard); then Thok ast Thok and The Limitless Blue (Hard); then Containment Bay S1T7, P1T6 and Z1T9.",
+    },
+  ],
   arr: [
     {
       id: "zodiacRelic",
