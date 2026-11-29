@@ -3,11 +3,16 @@
 import MaterialCard from "./MaterialCard.jsx";
 import { remainingMaterial } from "../../../utilities/materials.js";
 
-function Materials({ materials, counter }) {
+// `mainHandTotal`: main-hand weapons in the step (shields excluded)
+function Materials({ materials, counter, mainHandTotal }) {
   return (
     <>
       {materials.map((material) => {
-        const remaining = remainingMaterial(material, counter.length);
+        const remaining = remainingMaterial(
+          material,
+          counter.length,
+          mainHandTotal,
+        );
         return (
           <MaterialCard
             key={material.id}

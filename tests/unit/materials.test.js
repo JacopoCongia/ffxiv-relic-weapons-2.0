@@ -17,24 +17,46 @@ import {
 } from "../../src/utilities/ownedWeapons.js";
 
 describe("remainingMaterial", () => {
-  const material = { reqTotal: 15000, reqPerWeapon: 1000 };
+  describe("perWeapon", () => {
+    const material = { id: "gil", perWeapon: 1000 };
 
-  test("is reqTotal - reqPerWeapon * owned main-hand weapons", () => {
-    expect(remainingMaterial(material, 0)).toBe(15000);
-    expect(remainingMaterial(material, 1)).toBe(14000);
-    expect(remainingMaterial(material, 15)).toBe(0);
+    test("is perWeapon for every main-hand weapon not owned yet", () => {
+      expect(remainingMaterial(material, 0, 15)).toBe(15000);
+      expect(remainingMaterial(material, 1, 15)).toBe(14000);
+      expect(remainingMaterial(material, 14, 15)).toBe(1000);
+      expect(remainingMaterial(material, 15, 15)).toBe(0);
+    });
+
+    test("owning a PLD sword and shield counts once", () => {
+      const pld = data.penumbrae.filter((i) => i.wpnJobShort === "PLD");
+      const owned = addItems([], pld);
+      const count = ownedMainHand(owned, "penumbrae").length;
+      const total = countMainHand(data.penumbrae);
+      expect(count).toBe(1);
+      expect(remainingMaterial(material, count, total)).toBe(
+        1000 * (total - 1),
+      );
+    });
   });
 
-  test("can go below 0 (the card clamps it)", () => {
-    expect(remainingMaterial(material, 16)).toBe(-1000);
+  describe("once", () => {
+    const material = { id: "demiatma", once: 3 };
+
+    test("is the full amount until the first weapon is owned", () => {
+      expect(remainingMaterial(material, 0, 21)).toBe(3);
+    });
+
+    test("is 0 from the first weapon on", () => {
+      expect(remainingMaterial(material, 1, 21)).toBe(0);
+      expect(remainingMaterial(material, 20, 21)).toBe(0);
+      expect(remainingMaterial(material, 21, 21)).toBe(0);
+    });
   });
 
-  test("owning a PLD sword and shield counts once", () => {
-    const pld = data.penumbrae.filter((i) => i.wpnJobShort === "PLD");
-    const owned = addItems([], pld);
-    const count = ownedMainHand(owned, "penumbrae").length;
-    expect(count).toBe(1);
-    expect(remainingMaterial(material, count)).toBe(14000);
+  test("a material with neither shape is an error", () => {
+    expect(() => remainingMaterial({ id: "typo", perWepon: 3 }, 0, 21)).toThrow(
+      /typo/,
+    );
   });
 });
 
@@ -72,9 +94,12 @@ describe("weapon sections in sectionData.js", () => {
     (category, section) => {
       const items = data[category];
       const owned = ownedMainHand(addItems([], items), category).length;
+      const total = countMainHand(items);
 
       for (const material of section.materials) {
-        expect(displayAmount(remainingMaterial(material, owned))).toBe(0);
+        expect(displayAmount(remainingMaterial(material, owned, total))).toBe(
+          0,
+        );
       }
       if (section.tomestones !== null) {
         expect(
@@ -84,6 +109,23 @@ describe("weapon sections in sectionData.js", () => {
             section.tomestoneAmount,
           ),
         ).toBe(0);
+      }
+    },
+  );
+
+  test.each(weaponSections.map((s) => [s.category, s]))(
+    "%s: every material has exactly one of perWeapon or once",
+    (category, section) => {
+      for (const material of section.materials) {
+        const shapes = ["perWeapon", "once"].filter(
+          (key) => material[key] !== undefined,
+        );
+        expect(shapes, material.id).toHaveLength(1);
+        expect(Number.isInteger(material[shapes[0]]), material.id).toBe(true);
+        expect(material[shapes[0]], material.id).toBeGreaterThan(0);
+        // The old shape, replaced by the two above
+        expect(material, material.id).not.toHaveProperty("reqTotal");
+        expect(material, material.id).not.toHaveProperty("reqPerWeapon");
       }
     },
   );
