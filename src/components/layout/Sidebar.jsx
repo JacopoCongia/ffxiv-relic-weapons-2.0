@@ -39,10 +39,9 @@ function Sidebar({ isVisible, setIsVisible }) {
       name: "Stormblood",
       to: "/stormblood",
     },
-    // No page yet: shown greyed out, without a link
     {
       name: "Heavensward",
-      disabled: true,
+      to: "/heavensward",
     },
     {
       name: "A Realm Reborn",

@@ -55,6 +55,10 @@ const router = createBrowserRouter(
         element={<ExpansionPage expansion="stormblood" title="Eurekan" />}
       />
       <Route
+        path="heavensward"
+        element={<ExpansionPage expansion="heavensward" title="Anima" />}
+      />
+      <Route
         path="a-realm-reborn"
         element={<ExpansionPage expansion="arr" title="Zodiac" />}
       />
