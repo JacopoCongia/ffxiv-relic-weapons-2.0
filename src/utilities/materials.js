@@ -2,10 +2,18 @@
 // "Owned" counts are main-hand weapons only (see ownedWeapons.js): a Paladin
 // shield never needs its own materials.
 
-// Amount of a material still needed. Can be negative if the data asks for
-// less than the owned weapons used; displayAmount() clamps it for display.
-export function remainingMaterial(material, ownedMainHandCount) {
-  return material.reqTotal - material.reqPerWeapon * ownedMainHandCount;
+// Amount of a material still needed. A material in materialsData.js has
+// exactly one of:
+// - `perWeapon: n`: n for every main-hand weapon of the step not owned yet
+// - `once: n`: n until the first weapon of the step is owned, then nothing
+export function remainingMaterial(material, ownedMainHandCount, mainHandTotal) {
+  if (material.perWeapon !== undefined) {
+    return material.perWeapon * (mainHandTotal - ownedMainHandCount);
+  }
+  if (material.once !== undefined) {
+    return ownedMainHandCount === 0 ? material.once : 0;
+  }
+  throw new Error(`Material "${material.id}" has neither perWeapon nor once`);
 }
 
 // Tomestones still needed: `perWeapon` for each main-hand weapon not yet owned

@@ -13,10 +13,13 @@ function MaterialsContainer({
   tomestones,
   items,
 }) {
-  // Tomestones still needed for the main-hand weapons not owned yet (shields
-  // excluded; every weapon category has exactly one, the PLD shield)
+  // Main-hand weapons in the step: shields excluded (every weapon category
+  // has exactly one, the PLD shield)
+  const mainHandTotal = countMainHand(items);
+
+  // Tomestones still needed for the main-hand weapons not owned yet
   const tomestonesLeft = remainingTomestones(
-    countMainHand(items),
+    mainHandTotal,
     counter.length,
     tomestoneAmount,
   );
@@ -38,7 +41,11 @@ function MaterialsContainer({
         )}
 
         {/* Material Cards */}
-        <Materials materials={materials} counter={counter} />
+        <Materials
+          materials={materials}
+          counter={counter}
+          mainHandTotal={mainHandTotal}
+        />
       </div>
 
       {notes && (
