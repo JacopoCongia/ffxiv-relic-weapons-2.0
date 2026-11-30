@@ -53,7 +53,16 @@ function MaterialsContainer({
           <span className="text-xs font-bold uppercase tracking-widest text-red-500">
             Notes
           </span>
-          <p className="mt-1 text-gray-300">{notes}</p>
+          {/* A list of notes reads as separate points, a string as one */}
+          {Array.isArray(notes) ? (
+            <ul className="mt-2 list-disc space-y-2 pl-5 text-gray-300">
+              {notes.map((note) => (
+                <li key={note}>{note}</li>
+              ))}
+            </ul>
+          ) : (
+            <p className="mt-1 text-gray-300">{notes}</p>
+          )}
         </div>
       )}
     </div>

@@ -212,8 +212,11 @@ const sectionsData = {
       materials: materialsData.materials.heavensward.animated,
       tomestones: null,
       tomestoneAmount: null,
-      notes:
-        "Each Luminous Crystal drops only from FATEs finished with a Gold rating while the quest Soul without Life is active: Wind in The Sea of Clouds, Fire in Azys Lla, Lightning in The Churning Mists, Ice in Coerthas Western Highlands, Earth in The Dravanian Forelands and Water in The Dravanian Hinterlands. Instead of the six crystals, you can trade in one Zodiac Zeta weapon of any job (for a Paladin, the sword and the shield).",
+      notes: [
+        "Each Luminous Crystal drops only from FATEs finished with a Gold rating, while the quest Soul without Life is active.",
+        "Wind: The Sea of Clouds. Fire: Azys Lla. Lightning: The Churning Mists. Ice: Coerthas Western Highlands. Earth: The Dravanian Forelands. Water: The Dravanian Hinterlands.",
+        "Or skip the crystals: trade in one Zodiac Zeta weapon of any job (for a Paladin, the sword and the shield).",
+      ],
     },
     {
       id: "awoken",
@@ -223,8 +226,10 @@ const sectionsData = {
       materials: materialsData.materials.heavensward.awoken,
       tomestones: null,
       tomestoneAmount: null,
-      notes:
-        "No materials or tomestones. With the Animated weapon equipped, clear these dungeons in order (unsynced is fine): Snowcloak, Sastasha (Hard), The Sunken Temple of Qarn (Hard), The Keeper of the Lake, The Wanderer's Palace (Hard), Amdapor Keep (Hard), The Dusk Vigil, Sohm Al, The Aery and The Vault.",
+      notes: [
+        "No materials or tomestones.",
+        "With the Animated weapon equipped, clear these 10 dungeons in order (unsynced is fine): Snowcloak, Sastasha (Hard), The Sunken Temple of Qarn (Hard), The Keeper of the Lake, The Wanderer's Palace (Hard), Amdapor Keep (Hard), The Dusk Vigil, Sohm Al, The Aery and The Vault.",
+      ],
     },
     {
       id: "anima",
@@ -234,8 +239,11 @@ const sectionsData = {
       materials: materialsData.materials.heavensward.anima,
       tomestones: materialsData.tomestones.poetics,
       tomestoneAmount: 6000,
-      notes:
-        "The tomestones buy the 40 Unidentifiable items (150 each from Auriana in Mor Dhona or Hismena in Idyllshire). The four crafted items can also be bought for 5,000 Grand Company seals each. Trade each set of 10 Unidentifiable items and 4 crafted items to Cristiana in Mor Dhona.",
+      notes: [
+        "Buy the 40 Unidentifiable items with the tomestones: 150 each from Auriana in Mor Dhona or Hismena in Idyllshire.",
+        "The four crafted items can also be bought for 5,000 Grand Company seals each.",
+        "Trade each set of 10 Unidentifiable items and 4 crafted items to Cristiana in Mor Dhona.",
+      ],
     },
     {
       id: "hyperconductive",
@@ -256,8 +264,11 @@ const sectionsData = {
       materials: materialsData.materials.heavensward.reconditioned,
       tomestones: materialsData.tomestones.poetics,
       tomestoneAmount: 4500,
-      notes:
-        "The cards show 60 Umbrite and 60 Crystal Sand, the most a weapon needs: it can take a few less (about 57 to 60 of each). The tomestones buy the Umbrite (75 each from Hismena in Idyllshire). Ulan in Idyllshire gives 2 Crystal Sand for 5 Blue Crafters' Scrip Tokens, 5 Blue Gatherers' Scrip Tokens, or 5 Superior Enchanted Ink and 5 Thavnairian Mist.",
+      notes: [
+        "Buy the Umbrite with the tomestones: 75 each from Hismena in Idyllshire.",
+        "For Crystal Sand, Ulan in Idyllshire gives 2 for 5 Blue Crafters' Scrip Tokens, 5 Blue Gatherers' Scrip Tokens, or 5 Superior Enchanted Ink and 5 Thavnairian Mist.",
+        "The cards show 60 of each, the most a weapon needs. It can take a few less (about 57 to 60 of each).",
+      ],
     },
     {
       id: "sharpened",
@@ -267,8 +278,10 @@ const sectionsData = {
       materials: materialsData.materials.heavensward.sharpened,
       tomestones: materialsData.tomestones.poetics,
       tomestoneAmount: 2000,
-      notes:
-        "The tomestones buy all 50 Singing Clusters (40 each from Hismena in Idyllshire). The daily quest Cut from a Different Cloth gives 1 and the weekly quest Seeking Inspiration gives 18, so you may need fewer.",
+      notes: [
+        "Buy the 50 Singing Clusters with the tomestones: 40 each from Hismena in Idyllshire.",
+        "You may need to buy fewer: the daily quest Cut from a Different Cloth gives 1, and the weekly quest Seeking Inspiration gives 18.",
+      ],
     },
     {
       id: "complete",
@@ -278,8 +291,11 @@ const sectionsData = {
       materials: materialsData.materials.heavensward.complete,
       tomestones: materialsData.tomestones.poetics,
       tomestoneAmount: 1500,
-      notes:
-        "The tomestones buy the 15 Pneumite (100 each from Hismena or Auriana). As the weapon's job, also clear The Lost City of Amdapor (Hard), The Great Gubal Library (Hard) and Sohm Al (Hard), and fill about 2,000 points of Aetheric Density with Heavensward FATEs and duties, the Sharpened weapon equipped. Alexander - The Eyes of the Creator (Savage), unsynced, is the fastest.",
+      notes: [
+        "Buy the 15 Pneumite with the tomestones: 100 each from Hismena in Idyllshire or Auriana in Mor Dhona.",
+        "As the weapon's job, clear The Lost City of Amdapor (Hard), The Great Gubal Library (Hard) and Sohm Al (Hard), in any order.",
+        "Fill about 2,000 points of Aetheric Density by running Heavensward FATEs and duties with the Sharpened weapon equipped. The fastest way is Alexander - The Eyes of the Creator (Savage), unsynced.",
+      ],
     },
     {
       id: "lux",
@@ -289,8 +305,14 @@ const sectionsData = {
       materials: materialsData.materials.heavensward.lux,
       tomestones: materialsData.tomestones.poetics,
       tomestoneAmount: 500,
-      notes:
-        "The tomestones buy the Archaic Enchanted Ink. With the Complete weapon equipped, clear 12 trials unsynced, in four groups: The Bowl of Embers, The Howling Eye and The Navel (Hard); then Thornmarch, The Whorleater, The Striking Tree and The Akh Afah Amphitheatre (Hard); then Thok ast Thok and The Limitless Blue (Hard); then Containment Bay S1T7, P1T6 and Z1T9.",
+      notes: [
+        "Buy the Archaic Enchanted Ink with the tomestones.",
+        "With the Complete weapon equipped, clear 12 trials unsynced, in four groups. Finish each group before the next; inside a group, any order works.",
+        "Group 1: The Bowl of Embers, The Howling Eye and The Navel (Hard).",
+        "Group 2: Thornmarch, The Whorleater, The Striking Tree and The Akh Afah Amphitheatre (Hard).",
+        "Group 3: Thok ast Thok and The Limitless Blue (Hard).",
+        "Group 4: Containment Bay S1T7, P1T6 and Z1T9.",
+      ],
     },
   ],
   arr: [
@@ -302,8 +324,10 @@ const sectionsData = {
       materials: materialsData.materials.arr.zodiacRelic,
       tomestones: materialsData.tomestones.poetics,
       tomestoneAmount: 15,
-      notes:
-        "The base weapon is crafted from a recipe for your job that needs two materia. Buy the Radz-at-Han Quenching Oil from Auriana in Mor Dhona.",
+      notes: [
+        "The base weapon is crafted from a recipe for your job that needs two materia.",
+        "Buy the Radz-at-Han Quenching Oil from Auriana in Mor Dhona.",
+      ],
     },
     {
       id: "zenith",
@@ -324,8 +348,10 @@ const sectionsData = {
       materials: materialsData.materials.arr.atma,
       tomestones: null,
       tomestoneAmount: null,
-      notes:
-        "You need one of each of the 12 Atmas per weapon. Each Atma has a 20% chance to drop from a FATE in its zone while your Zenith weapon is equipped.",
+      notes: [
+        "You need one of each of the 12 Atmas per weapon.",
+        "Each Atma has a 20% chance to drop from a FATE in its zone while your Zenith weapon is equipped.",
+      ],
     },
     {
       id: "animus",
@@ -335,8 +361,11 @@ const sectionsData = {
       materials: materialsData.materials.arr.animus,
       tomestones: materialsData.tomestones.poetics,
       tomestoneAmount: 900,
-      notes:
-        "No materials. Buy the 9 Trials of the Braves books for your weapon from G'jusana (100 tomestones each), one at a time, and finish each book's dungeons, FATEs, leves and enemies with your Atma weapon equipped.",
+      notes: [
+        "No materials.",
+        "Buy the 9 Trials of the Braves books for your weapon from G'jusana (100 tomestones each), one at a time.",
+        "With your Atma weapon equipped, finish each book's dungeons, FATEs, leves and enemies.",
+      ],
     },
     {
       id: "novus",
@@ -346,8 +375,11 @@ const sectionsData = {
       materials: materialsData.materials.arr.novus,
       tomestones: materialsData.tomestones.poetics,
       tomestoneAmount: 1200,
-      notes:
-        "Each Mysterious Map (75 tomestones) gives 5 Alexandrite, so you need 15 maps per weapon; the daily quest Morbid Motivation gives one map for free. You also need 75 successful materia infusions, from grade I to IV.",
+      notes: [
+        "Each Mysterious Map (75 tomestones) gives 5 Alexandrite, so you need 15 maps per weapon.",
+        "The daily quest Morbid Motivation gives one map for free.",
+        "You also need 75 successful materia infusions, from grade I to IV.",
+      ],
     },
     {
       id: "nexus",
@@ -357,8 +389,11 @@ const sectionsData = {
       materials: materialsData.materials.arr.nexus,
       tomestones: null,
       tomestoneAmount: null,
-      notes:
-        "No materials or tomestones. Soulglaze your weapon, then fill it with light by running duties with it equipped. The Final Coil of Bahamut - Turn 4, The Bowl of Embers (Extreme) and Thornmarch (Extreme) give the most. Paladins soulglaze both the sword and the shield.",
+      notes: [
+        "No materials or tomestones.",
+        "Soulglaze your weapon, then fill it with light by running duties with it equipped. Paladins soulglaze both the sword and the shield.",
+        "The Final Coil of Bahamut - Turn 4, The Bowl of Embers (Extreme) and Thornmarch (Extreme) give the most light.",
+      ],
     },
     {
       id: "zodiacBraves",
@@ -368,8 +403,11 @@ const sectionsData = {
       materials: materialsData.materials.arr.zodiacBraves,
       tomestones: materialsData.tomestones.poetics,
       tomestoneAmount: 800,
-      notes:
-        "Each Bombard Core costs 20,000 Grand Company seals, and the Furite Sand, Allagan Resin, Bronze Lake Crystal and Brass Kettle cost 100,000 gil each. You also craft eight High Quality items, two for each of the four quests.",
+      notes: [
+        "Each Bombard Core costs 20,000 Grand Company seals.",
+        "The Furite Sand, Allagan Resin, Bronze Lake Crystal and Brass Kettle cost 100,000 gil each.",
+        "You also craft eight High Quality items, two for each of the four quests.",
+      ],
     },
     {
       id: "zeta",
@@ -379,8 +417,11 @@ const sectionsData = {
       materials: materialsData.materials.arr.zeta,
       tomestones: materialsData.tomestones.poetics,
       tomestoneAmount: 600,
-      notes:
-        "No materials. Buy the 12 mahatmas from Remon in Western La Noscea (50 tomestones each) and fill them one at a time by running duties with your weapon equipped.",
+      notes: [
+        "No materials.",
+        "Buy the 12 mahatmas from Remon in Western La Noscea (50 tomestones each).",
+        "Fill them one at a time by running duties with your weapon equipped.",
+      ],
     },
   ],
 };
