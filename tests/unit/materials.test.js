@@ -130,6 +130,20 @@ describe("weapon sections in sectionData.js", () => {
     },
   );
 
+  test.each(weaponSections.map((s) => [s.category, s]))(
+    "%s: notes are missing, a string, or a list of unique strings",
+    (category, section) => {
+      // MaterialsContainer shows a string as one paragraph and a list as
+      // bullet points, keyed by their text (so no two can be the same)
+      const { notes } = section;
+      if (notes === undefined || typeof notes === "string") return;
+      expect(Array.isArray(notes)).toBe(true);
+      expect(notes.length).toBeGreaterThan(0);
+      expect(notes.every((note) => typeof note === "string")).toBe(true);
+      expect(new Set(notes).size).toBe(notes.length);
+    },
+  );
+
   test.each(weaponSections.map((s) => [s.category]))(
     "%s: has exactly one shield, the PLD one",
     (category) => {
