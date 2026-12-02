@@ -6,6 +6,7 @@ import data from "../../src/data/data.js";
 import sectionsData from "../../src/data/sectionData.js";
 import {
   displayAmount,
+  formatAmount,
   isMaterialDone,
   remainingMaterial,
   remainingTomestones,
@@ -85,6 +86,23 @@ describe("isMaterialDone / displayAmount", () => {
   });
 });
 
+describe("formatAmount", () => {
+  test("small amounts are written in full, with separators", () => {
+    expect(formatAmount(0)).toBe("0");
+    expect(formatAmount(40)).toBe("40");
+    expect(formatAmount(19500)).toBe("19,500");
+    expect(formatAmount(99999)).toBe("99,999");
+  });
+
+  test("from 100,000 up, the short form", () => {
+    expect(formatAmount(100000)).toBe("100K");
+    expect(formatAmount(800000)).toBe("800K");
+    expect(formatAmount(4000000)).toBe("4M");
+    expect(formatAmount(3600000)).toBe("3.6M");
+    expect(formatAmount(1250000)).toBe("1.25M");
+  });
+});
+
 // Checks on the real data, so the math above gives the right numbers
 describe("weapon sections in sectionData.js", () => {
   const weaponSections = Object.values(sectionsData).flat();
@@ -126,6 +144,10 @@ describe("weapon sections in sectionData.js", () => {
         // The old shape, replaced by the two above
         expect(material, material.id).not.toHaveProperty("reqTotal");
         expect(material, material.id).not.toHaveProperty("reqPerWeapon");
+        // Optional: only set on currencies (gil, seals), and then true
+        if ("currency" in material) {
+          expect(material.currency, material.id).toBe(true);
+        }
       }
     },
   );
