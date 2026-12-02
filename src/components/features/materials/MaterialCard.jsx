@@ -2,7 +2,11 @@
 import { useState } from "react";
 import { motion } from "motion/react";
 import { showFallbackIcon } from "../../../utilities/imageFallback.js";
-import { displayAmount, isMaterialDone } from "../../../utilities/materials.js";
+import {
+  displayAmount,
+  formatAmount,
+  isMaterialDone,
+} from "../../../utilities/materials.js";
 
 function MaterialCard({ name, icon, amount, type = "Material" }) {
   // State to handle card expansion
@@ -46,8 +50,10 @@ function MaterialCard({ name, icon, amount, type = "Material" }) {
 
       <div
         className={`ml-auto font-mono text-[1.125rem] font-bold ${isDone ? "text-gray-500" : "text-cyan-500"}`}
+        // The exact number on hover, when the card shows the short form
+        title={shownAmount.toLocaleString("en-US")}
       >
-        {shownAmount}
+        {formatAmount(shownAmount)}
       </div>
     </motion.div>
   );

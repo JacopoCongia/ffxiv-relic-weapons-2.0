@@ -34,3 +34,16 @@ export function isMaterialDone(amount) {
 export function displayAmount(amount) {
   return isMaterialDone(amount) ? 0 : amount;
 }
+
+// How a card writes its number: with thousands separators, and from 100,000
+// up in the short form players use for gil (800K, 4M, 3.6M), so the number
+// doesn't squeeze the item name on the card
+export function formatAmount(amount) {
+  if (amount >= 100000) {
+    return new Intl.NumberFormat("en-US", {
+      notation: "compact",
+      maximumFractionDigits: 2,
+    }).format(amount);
+  }
+  return amount.toLocaleString("en-US");
+}

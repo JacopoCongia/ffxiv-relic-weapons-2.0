@@ -19,6 +19,8 @@ function Materials({ materials, counter, mainHandTotal }) {
             name={material.name}
             icon={material.icon}
             amount={remaining}
+            // Gil and seals are labelled like the tomestone card
+            type={material.currency ? "Currency" : "Material"}
           />
         );
       })}

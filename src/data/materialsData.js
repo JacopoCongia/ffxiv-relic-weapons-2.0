@@ -141,6 +141,24 @@ const materialsData = {
       ],
       nexus: [],
       zodiacBraves: [
+        // What the items below cost: 4 Bombard Cores at 20,000 seals each,
+        // and the four 100,000 gil items
+        {
+          id: "grand_company_seals",
+          name: "Grand Company Seals",
+          icon: "/icons/grand_company_seals.png",
+          perWeapon: 80000,
+          currency: true,
+          category: "zodiacBraves",
+        },
+        {
+          id: "gil",
+          name: "Gil",
+          icon: "/icons/gil.png",
+          perWeapon: 400000,
+          currency: true,
+          category: "zodiacBraves",
+        },
         {
           id: "bombard_core",
           name: "Bombard Core",
@@ -351,6 +369,7 @@ const materialsData = {
           name: "Gil",
           icon: "/icons/gil.png",
           perWeapon: 1000,
+          currency: true,
           category: "antiquated",
         },
       ],
